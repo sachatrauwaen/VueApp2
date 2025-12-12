@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="vueapp2.client/vueapp2.client.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+  <Project Path="VueApp2.Server/VueApp2.Server.csproj" />
+</Solution>
